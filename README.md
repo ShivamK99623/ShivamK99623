@@ -1,10 +1,14 @@
 <div align="center">
 
+<img src="./ai-agent-robot.svg" alt="Animated AI Agent Robot" width="220" />
+
 # Hi there, I'm Shivam Kumar 👋
 
 **Full Stack Developer** · Graduate of **Raj School of Management & Science** · India
 
 [![GitHub](https://img.shields.io/badge/GitHub-ShivamK99623-181717?style=for-the-badge&logo=github)](https://github.com/ShivamK99623)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivamk99623)
+[![Naukri](https://img.shields.io/badge/Naukri-Profile-275DF5?style=for-the-badge&logo=naukri&logoColor=white)](https://www.naukri.com/)
 
 </div>
 
