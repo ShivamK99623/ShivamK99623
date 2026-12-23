@@ -24,6 +24,22 @@ I'm **Shivam Kumar**, a Full Stack Developer building modern web applications an
 
 ---
 
+### Specialization
+
+- **Full Stack Web Development:** Building responsive, accessible web applications with **Next.js**, **React**, **TypeScript**, and **Node.js**.
+- **AI Agent Systems:** Designing stateful multi-step agent workflows using **LangGraph**, **OpenRouter Gemini**, and **MCP (Model Context Protocol)** connectors.
+- **API & Backend Engineering:** Developing RESTful services, authentication flows, and deterministic safety/approval pipelines in **Python** and **TypeScript**.
+
+---
+
+### Experience
+
+- **Full Stack & AI Agent Developer** *(Projects & Open Source)*
+  - Built multi-tenant AI agent workspaces featuring streaming chat, voice input, connector integrations (Gmail, Calendar, Drive, WhatsApp), and human-in-the-loop approval gates.
+  - Designed clean editorial UIs and end-to-end TypeScript/Python architectures with Dockerized deployments.
+
+---
+
 ### Tech Stack
 
 **Frontend**
